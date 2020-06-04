@@ -4,3 +4,5 @@ Historias de usuario RESIFY:
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1 | Manager | Registrar mi residencia de jubilación en el sistema  | Permitir a los ancianos inscribirse en ella.  | Alfonso |
 | 3 | Manager | Aceptar o rechazar las inscripciones a mi residencia  | Seleccionar a los candidatos más afines.  | Alfonso |
+| 5 | Manager | Registrar las buenas acciones en mi residencia de jubilación   | Incidir en estas acciones y mejorar la calidad de nuestra comunidad.  | Yassin |
+| 6 | Manager | Registrar las incidencias en mi residencia de jubilación  | Detectar conflictos internos y mejorar la calidad de nuestros servicios. | Yassin |
